@@ -1,0 +1,115 @@
+# MTL file - created by a modified js OBJExporter
+
+newmtl metalFrame
+Tr 0.0000
+Tf 1.0000 1.0000 1.0000
+illum 1
+Pm 1
+Pds 1
+Pl 1
+Pcc 1
+Pccr 0.04
+Pccns 1-1
+Prfl 0.5
+Pior 1.5
+Pshc 0 0 0
+Pshr 1
+Psi 1
+Psc 1 1 1
+Ka 1 1 1
+Kd 0.9459720830544086 0.6018418723488622 0.8047255420941569
+Ke 0 0 0
+
+newmtl lens
+Tr 0.75
+Tf 1.0000 1.0000 1.0000
+illum 1
+Pr 0.08974039169399439
+Pds 1
+Pl 1
+Pccns 1-1
+Prfl 0.5
+Pior 1.5
+Pshc 0 0 0
+Pshr 1
+Psi 1
+Psc 1 1 1
+Ptr 0.977184646179493
+Ka 1 1 1
+Kd 1 1 1
+Ke 0 0 0
+
+newmtl earstick
+Tr 0.24100922957113213
+Tf 1.0000 1.0000 1.0000
+illum 1
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.1541302863174803 0.036405622767897876 0.31418273577386646
+Ke 0 0 0
+
+newmtl black
+Tr 0.0000
+Tf 1.0000 1.0000 1.0000
+illum 1
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0 0 0
+Ke 0 0 0
+
+newmtl brown
+Tr 0.0000
+Tf 1.0000 1.0000 1.0000
+illum 1
+Pm 0.4730383358785128
+Pr 0.053235825581183116
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.390917 0.10052399999999997 0.052970599999999965
+Ke 0 0 0
+
+newmtl white
+Tr 0.0000
+Tf 1.0000 1.0000 1.0000
+illum 1
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 1 1 1
+Ke 0 0 0
+
+newmtl material
+Tr 0.0000
+Tf 1.0000 1.0000 1.0000
+illum 1
+Pm 0.5156269963434593
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.4004462379002574 0.004353074292876134 0
+Ke 0 0 0
+
+newmtl rubberPeice
+Tr 0.8007459099675718
+Tf 1.0000 1.0000 1.0000
+illum 1
+Pr 0.181818
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.8 0.8 0.8
+Ke 0 0 0
+
+newmtl Material.001
+Tr 0.0000
+Tf 1.0000 1.0000 1.0000
+illum 1
+Pm 1
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 1 1 1
+Ke 0 0 0
